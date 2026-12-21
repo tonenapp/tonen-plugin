@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tonen",
+  "version": "2026.12.21+10",
+  "description": "Tonen adds a feedback bar to running websites. Add Tonen to staging, connect or sign in, read website comments and make requested fixes.",
+  "author": {
+    "name": "Wouter de Bres",
+    "url": "https://tonen.app"
+  },
+  "homepage": "https://tonen.app",
+  "license": "Apache-2.0",
+  "keywords": [
+    "design collaboration",
+    "prototype feedback",
+    "website feedback",
+    "live walkthroughs",
+    "cursor following",
+    "agent-assisted fixes"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Tonen",
+        "shortDescription": "Discuss website feedback",
+        "longDescription": "Read feedback pinned to a running website or prototype. Find the page and element behind a comment, summarize a discussion and reply when asked. With access to the repository, you can add the feedback bar or implement a requested change. A person reviews the result and resolves the comment. The website bar supports live cursors and optional following during walkthroughs. Connect a Tonen member account to access its projects. Reviewers can comment on the site without installing the plugin.",
+        "developerName": "Bres Design",
+        "category": "Productivity",
+        "capabilities": [
+          "Collect and discuss prototype feedback",
+          "Guide a live website review",
+          "Make requested fixes from comments"
+        ],
+        "websiteURL": "https://tonen.app",
+        "defaultPrompt": [
+          "Show me my Tonen projects and summarize the open feedback on the one I choose.",
+          "Help me walk someone through this prototype using live cursors and following.",
+          "Read the comments on this prototype and implement the changes I approve."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png",
+        "supportURL": "https://github.com/tonenapp/tonen-plugin/blob/codex-docs/SUPPORT.md",
+        "privacyPolicyURL": "https://github.com/tonenapp/tonen-plugin/blob/codex-docs/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/tonenapp/tonen-plugin/blob/codex-docs/TERMS.md"
+      },
+      "onboardingSkill": "./skills/setup/SKILL.md"
+    }
+  }
+}

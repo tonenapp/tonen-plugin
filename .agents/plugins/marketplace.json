@@ -1,0 +1,17 @@
+{
+  "name": "tonen",
+  "plugins": [
+    {
+      "name": "tonen",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tonen"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
