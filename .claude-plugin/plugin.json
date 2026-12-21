@@ -1,12 +1,14 @@
 {
   "name": "tonen",
-  "version": "2026.12.21",
+  "version": "2026.12.21+1",
   "description": "Review feedback pinned to a running website or prototype. Summarize open questions, reply in context, and work through requested fixes in Claude Code.",
   "author": {
     "name": "Tonen",
     "url": "https://tonen.app"
   },
-  "homepage": "https://tonen.app/how-it-works",
+  "homepage": "https://tonen.app",
+  "documentationUrl": "https://tonen.app/how-it-works",
+  "keywords": ["website feedback", "design review", "prototypes", "comments"],
   "repository": "https://github.com/tonenapp/tonen-plugin",
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://github.com/tonenapp/tonen-plugin/blob/claude-directory/PRIVACY.md"
