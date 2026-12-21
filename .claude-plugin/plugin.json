@@ -1,9 +1,9 @@
 {
   "name": "tonen",
-  "version": "2026.12.21+1",
+  "version": "2026.12.21+2",
   "description": "Review feedback pinned to a running website or prototype. Summarize open questions, reply in context, and work through requested fixes in Claude Code.",
   "author": {
-    "name": "Tonen",
+    "name": "Wouter de Bres",
     "url": "https://tonen.app"
   },
   "homepage": "https://tonen.app",
